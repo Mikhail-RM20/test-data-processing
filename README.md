@@ -26,7 +26,7 @@ Python-скрипт для автоматического расчёта дин�
 
 1. **Клонируйте репозиторий и перейдите в папку проекта:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Mikhail-RM20/test-data-processing.git
    cd test-data-processing
    ```
 
